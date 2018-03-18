@@ -1,3 +1,5 @@
+Further explanation and examples at the bottom.
+
 | config.json settings   | Function |
 |-----------|--------------|
 | port | Set the local port of the orangebot to listen on. |
