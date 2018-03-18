@@ -8,7 +8,11 @@
 | !record | Enables / Disables GOTV Demo recording (make sure to have GOTV enabled) |
 | !overtime | Enables / Disables Overtime. (Aliases: !ot) |
 | !settings | Shows match settings. |
-| --- | --- |
+
 | Player commands | Description |
 | --- | --- |
-| !settings | Shows match settings. |
+| !start | Starts a BO1-match in current map or BO[n] match in listed maps. (Aliases: !startmatch, !map, !maps, !match) |
+| !pause | Pauses the match on next freeze time. Match will resume when both teams are ready. |
+| !ready | Tells the bot your team is ready to start or resume the match. (Aliases: !resume, !unpause, !r) |
+| !swap / !stay | Pick the site you want to play on after you won knife. |
+| !score | Displays score of all played maps. (Aliases: !stats, !status, !scores|
