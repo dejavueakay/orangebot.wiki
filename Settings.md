@@ -1,5 +1,7 @@
 Further explanation and examples at the bottom.
 
+## config.json
+
 | config.json settings   | Function |
 |-----------|--------------|
 | port | Set the local port of the orangebot to listen on. |
@@ -11,8 +13,17 @@ Further explanation and examples at the bottom.
 | config_warmup | Sets the config file executed when a match was started. Default is cfg/warmup.cfg |
 | config_knife | Sets the config file executed when knife begins. Default is cfg/knife.cfg |
 | config_match | Sets the config file executed when a match goes live. Default is cfg/match.cfg |
+| config_overtime | Sets the config file executed when OT is enabled. Default is cfg/overtime.cfg |
 | recorddemo | Sets the default GOTV recording option. If true, demos will be recorded automatically recorded. If false, can be activated by !record.|
+| knifedefault | Sets the knife default setting (true / false). |
+| otdefault | Sets overtime default setting (true / false). |
 | pause_time | Limit the maximum duration for a pause in seconds. Set to 0 to not set any time limit. |
 | pause_uses | Limit how often teams can call a pause per map. Set to 0 to not set any limit. |
 | ready_time | Limit the time both teams have to be ready for match start. Set to 0 to not set any limit. |
 | serverType | If your node.js server is running on the same machine as the CS:GO server use `local`, if not use `external`. |
+
+## Examples
+
+### server
+
+ahuhuhuhz
