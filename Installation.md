@@ -3,39 +3,42 @@
 ## Prerequisites
 You will need to install nodejs + npm. Do not use a package manager since the most repos do not have npm included. Instead, use:
 
-> `curl -sL https://deb.nodesource.com/setup_8.x | bash -`
-
-> `apt-get install -y nodejs`
+```
+curl -sL https://deb.nodesource.com/setup_8.x | bash -
+apt-get install -y nodejs
+```
 
 for debian based distributions (Ubuntu etc.). Use this for RHEL, Fedora, CentOS etc.:
-
-> `curl -sL https://rpm.nodesource.com/setup_9.x | bash -`
-
-> `yum install -y nodejs`
+```
+curl -sL https://rpm.nodesource.com/setup_9.x | bash -
+yum install -y nodejs
+```
 
 See [here](https://github.com/nodesource/distributions) for further help.
 
 
 ## Installation
 
-1. Either download the zip archive:
-
-> `wget https://github.com/dejavueakay/orangebot/archive/master.zip`
+1. Either download the zip archive and extract it:
+```
+wget https://github.com/dejavueakay/orangebot/archive/master.zip
+unzip master.zip
+```
 
 Or clone the repository if you have git installed:
 
-> `git clone https://github.com/dejavueakay/orangebot.git`
+`git clone https://github.com/dejavueakay/orangebot.git`
 
 2. Change into the directory:
 
-> `cd orangebot`
+`cd orangebot`
 
 3. Install node dependencies
 
-> `npm install`
+`npm install`
 
 4. Set up your config.json file and run your bot for the first time:
 
-> `node orangebot.js`
+`node orangebot.js`
 
 See this link for making the bot run permanently.
