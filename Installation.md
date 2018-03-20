@@ -41,6 +41,6 @@ Or clone the repository if you have git installed:
 
 `node orangebot.js -i config.json`
 
-use the -i flag to pass your own ini file to the bot. If -i flag is not set, the bot will default to `config.json`.
+use the `-i` flag to pass your own ini file to the bot. If `-i` flag is not set, the bot will default to `config.json`.
 
 See this link for making the bot run permanently.
