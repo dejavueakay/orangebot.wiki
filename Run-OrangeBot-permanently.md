@@ -2,7 +2,7 @@
 
 ## systemd
 
-The easiest and most reliable option to keep the bot running at all times (i. e. restart it on crashing) is using a systemd service. systemd is a start up manager that sees increasing popularity as debian and ubuntu default to it since some time. If you're not sure wether you're running systemd, check by running the command `systemctl` as root.
+The easiest and most reliable option to keep the bot running at all times (i. e. restart it on crashing) is using a systemd service. systemd is a start up manager that sees increasing popularity as debian and ubuntu started to default to it since some time. If you're not sure wether you're running systemd, check by running the command `systemctl` as root.
 
 To add OrangeBot as a systemd service, you will need to create a new service:
 
