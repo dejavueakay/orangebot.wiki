@@ -43,4 +43,4 @@ Or clone the repository if you have git installed:
 
 use the `-i` flag to pass your own ini file to the bot. If `-i` flag is not set, the bot will default to `config.json`.
 
-See this link for making the bot run permanently.
+See [this link](https://github.com/dejavueakay/orangebot/wiki/Run-OrangeBot-permanently-using-node.js) for making the bot run permanently.
