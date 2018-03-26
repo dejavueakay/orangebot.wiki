@@ -6,7 +6,7 @@ The easiest and most reliable option to keep the bot running at all times (i. e.
 
 To add OrangeBot as a systemd service, you will need to create a new service:
 
-`nano /etc/systemd/system/`
+`nano /etc/systemd/system/orangebot.service`
 
 file with the following content:
 
