@@ -56,3 +56,13 @@ Follow this tutorial on how to install node.js and npm: [Tutorial](http://blog.t
 1. Download the archive and unzip it: [master archive](https://github.com/dejavueakay/orangebot/archive/master.zip). 
 2. Create a folder `orangebot` in your Documents folder and unzip all the files into that directory.
 3. Hit Windows Key + R and type in `cmd` to open up a command prompt. 
+
+# Mac OS
+
+## Prerequisites
+
+Follow this tutorial on how to install node.js and npm: [Tutorial](https://coolestguidesontheplanet.com/installing-node-js-on-macos/)
+
+## Installation
+
+1. 
