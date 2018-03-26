@@ -24,4 +24,23 @@ Further explanation and examples at the bottom.
 
 ### server
 
-ahuhuhuhz
+If you want to connect OrangeBot to multiple servers, the syntax looks like this:
+
+```
+"server": [{
+                "host": "10.8.0.1",
+                "port": 27015,
+                "rconpass": "betasoftware"
+        },{
+                "host": "10.8.0.2",
+                "port": 27015,
+                "rconpass": "gammasoftware"
+                }],
+```
+
+### default_rcon
+
+This password is **ONLY** used when connecting OrangeBot manually via logaddress_add. To do that, type the following in your console: 
+```
+connect YOURSERVER; password YOURPASSWORD; rcon_password YOURRCON; rcon sv_whitelist_address YOURPUBLICIP; rcon logaddress_add YOURPUBLICIP:1337;rcon log on; rcon rcon_password [default_rcon]
+```
