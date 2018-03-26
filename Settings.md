@@ -22,7 +22,7 @@ Further explanation and examples at the bottom.
 
 ## Examples
 
-### server
+### server[]
 
 If you want to connect OrangeBot to multiple servers, the syntax looks like this:
 
@@ -38,9 +38,17 @@ If you want to connect OrangeBot to multiple servers, the syntax looks like this
                 }],
 ```
 
+### admins[]
+
+With the following example you can add multiple admins:
+```
+"admins": ["STEAMID64", "STEAMID64", "STEAMID64", "STEAMID64"],
+```
+
 ### default_rcon
 
 This password is **ONLY** used when connecting OrangeBot manually via logaddress_add. To do that, type the following in your console: 
 ```
 connect YOURSERVER; password YOURPASSWORD; rcon_password YOURRCON; rcon sv_whitelist_address YOURPUBLICIP; rcon logaddress_add YOURPUBLICIP:1337;rcon log on; rcon rcon_password [default_rcon]
 ```
+
