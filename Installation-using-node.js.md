@@ -44,3 +44,15 @@ Or clone the repository if you have git installed:
 use the `-i` flag to pass your own ini file to the bot. If `-i` flag is not set, the bot will default to `config.json`.
 
 See [this link](https://github.com/dejavueakay/orangebot/wiki/Run-OrangeBot-permanently-using-node.js) for making the bot run permanently.
+
+# Windows
+
+## Prerequisites
+
+Follow this tutorial on how to install node.js and npm: [Tutorial](http://blog.teamtreehouse.com/install-node-js-npm-windows)
+
+## Installation
+
+1. Download the archive and unzip it: [master archive](https://github.com/dejavueakay/orangebot/archive/master.zip). 
+2. Create a folder `orangebot` in your Documents folder and unzip all the files into that directory.
+3. Hit Windows Key + R and type in `cmd` to open up a command prompt. 
