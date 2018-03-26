@@ -1,5 +1,5 @@
 # Using node.js
-* [Installation](https://github.com/dejavueakay/orangebot/wiki/Installation-using-nodejs)
+* [Installation](https://github.com/dejavueakay/orangebot/wiki/Installation-using-node.js)
 * [Configuration](https://github.com/dejavueakay/orangebot/wiki/Settings)
 * [Running the bot / Startup](https://github.com/dejavueakay/orangebot/wiki/Run-OrangeBot-permanently-using-node.js)
 # Using the binaries
