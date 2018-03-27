@@ -4,13 +4,13 @@
 You will need to install nodejs + npm. Do not use a package manager since the most repos do not have npm included. Instead, use:
 
 ```
-curl -sL https://deb.nodesource.com/setup_8.x | bash -
+curl -sL https://deb.nodesource.com/setup_6.x | bash -
 apt-get install -y nodejs
 ```
 
 for debian based distributions (Ubuntu etc.). Use this for RHEL, Fedora, CentOS etc.:
 ```
-curl -sL https://rpm.nodesource.com/setup_9.x | bash -
+curl -sL https://rpm.nodesource.com/setup_6.x | bash -
 yum install -y nodejs
 ```
 
