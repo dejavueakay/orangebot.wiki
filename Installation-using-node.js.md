@@ -65,4 +65,8 @@ Follow this tutorial on how to install node.js and npm: [Tutorial](https://coole
 
 ## Installation
 
-1. 
+1. Download the archive and unzip it: [master archive](https://github.com/dejavueakay/orangebot/archive/master.zip). 
+2. Create a folder `orangebot` in your Documents folder and unzip all the files into that directory.
+3. Hit CMD + Space to open up spotlight, type in "Terminal" and open it.
+4. Type in `cd Documents/orangebot` to change the directory.
+5. Type in `node orangebot.js` to start the bot.
