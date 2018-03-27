@@ -5,8 +5,9 @@
 | !force | Forces match/knife start. |
 | !restore [round] | Restarts the match at a given round by using backup files. (Aliases: !replay) |
 | !knife | Enables / Disables knife round. |
-| !record | Enables / Disables GOTV Demo recording (make sure to have GOTV enabled) |
+| !record | Enables / Disables GOTV Demo recording (make sure GOTV is enabled!) |
 | !overtime | Enables / Disables Overtime. (Aliases: !ot) |
+| !fullmap | Enables / Disables Fullmap (outplay a match with 30 rounds). (Aliases: !ot) |
 | !settings | Shows match settings. |
 
 | Player commands | Description |
