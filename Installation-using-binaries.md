@@ -1,6 +1,6 @@
 # Linux and Mac OS
 
-1. Download and unzip the appropriate binary (x64 / x86) and set execute permissions:
+1. Download and unzip the appropriate binary (x64 / x86) [from here](https://github.com/dejavueakay/orangebot/releases) and set execute permissions:
 
 ```
 mkdir orangebot && cd orangebot
