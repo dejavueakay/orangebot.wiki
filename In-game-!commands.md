@@ -7,7 +7,7 @@
 | !knife | Enables / Disables knife round. |
 | !record | Enables / Disables GOTV Demo recording (make sure GOTV is enabled!) |
 | !overtime | Enables / Disables Overtime. (Aliases: !ot) |
-| !fullmap | Enables / Disables Fullmap (outplay a match with 30 rounds). (Aliases: !ot) |
+| !fullmap | Enables / Disables Fullmap (outplay a match with 30 rounds). |
 | !settings | Shows match settings. |
 
 | Player commands | Description |
